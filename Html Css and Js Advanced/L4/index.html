@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <header>
+        <h1>My Photo Gallery</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="gallery">
+            <h2>Featured Image</h2>
+
+            <picture>
+                <source srcset="https://picsum.photos/800/400" media="(min-width: 800px)">
+                <source srcset="https://picsum.photos/600/300" media="(min-width: 500px)">
+                <img src="https://picsum.photos/400/200" 
+                     alt="Beautiful random landscape image">
+            </picture>
+        </section>
+
+        <section>
+            <h2>My Favourite Topics</h2>
+
+            <ul>
+                <li><a href="#photography">Photography</a></li>
+                <li><a href="#travel">Travel</a></li>
+                <li><a href="#technology">Technology</a></li>
+            </ul>
+
+            <h3 id="photography">Photography</h3>
+            <p>Photography allows me to capture special moments and landscapes.</p>
+
+            <h3 id="travel">Travel</h3>
+            <p>Traveling helps me explore new cultures and places.</p>
+
+            <h3 id="technology">Technology</h3>
+            <p>Technology inspires me to learn about innovation.</p>
+
+        </section>
+
+    </main>
+
+
+</body>
+</html>

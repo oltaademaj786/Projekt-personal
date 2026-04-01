@@ -1,0 +1,59 @@
+h1{
+    letter-spacing: 15px;
+    word-spacing: 13px;
+    color: red;
+    font-family: Digital;
+
+}
+
+/* p{
+    text-indent: 50px;
+    text-align: center;
+    writing-mode: horizontal-tb;
+    font-family: Bodoni MT,Didot,Didot LT STD,Hoefler Text,Garamond,Times New Roman,serif; 
+} */
+
+h2{
+    text-decoration: overline;
+}
+
+h3{
+    text-decoration: line-through;   
+}
+
+h4{
+    text-decoration: underline;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+    clip-path: circle(50% at 50% 50%);
+}
+
+@font-face{
+    src: url(../fonts/PapillionSwashed_PERSONAL_USE_ONLY.otf);
+    font-family: Digital;
+}
+
+.MyElement{
+    color: blueviolet;
+}
+
+#normalText{
+    font-style: normal;
+    font-size: 20px;
+    font-weight: normal;
+
+}
+
+#italicText{
+    font-style: italic;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+#obliqueText{
+    font-style: oblique;
+}
+

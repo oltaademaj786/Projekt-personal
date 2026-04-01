@@ -1,0 +1,76 @@
+/* Margins */
+/* p{ 
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-right: 150px;
+    margin-left: 80px;
+}*/
+
+/* p{
+    margin: 100px 150px 100px 80px;
+} */
+
+/* p{
+    margin: 300px;
+} */
+
+/* p{
+    margin:n25px 50px 70px;
+} */
+
+/* div{
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-left: 80px;
+    padding-bottom: 50px;
+    background-color: aqua;
+
+} */
+
+/* div{
+    padding: 50px 30px 50px 80px;
+    background-color: aqua;
+
+} */
+
+/* div{
+    height: 200px;
+    width: 50%;
+    background-color: powderblue;
+} */
+
+/* div{
+    height: 200px;
+    max-width: 500px;
+    background-color: powderblue;
+} */
+
+div{
+    width: 300px;
+    border: 15px solid green;
+    padding: 50px;
+    margin: 20px;
+    color: white;
+}
+
+/* p{
+    color: red;
+} */
+
+/* p{
+    color: rgb(197, 47, 171);
+} */
+
+/* p{
+    color: #c42fab;
+} */
+
+/* body{
+    background-color: lightblue;
+} */
+p{
+    color: white;
+}
+body{
+    background: url(../DJ-FB20-40-46-1000px.jpg);
+}
